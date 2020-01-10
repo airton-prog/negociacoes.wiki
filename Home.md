@@ -1,1 +1,2 @@
-Welcome to the negociacoes wiki!
+Welcome to the negociacoes wiki
+
